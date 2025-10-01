@@ -1,11 +1,11 @@
 Mailer example 
 Files:
--db.sql — SQL для создания базы данных и таблиц (MySQL/MariaDB)
--db.php — подключение к базе данных через PDO
--upload.php — эндпоинт для загрузки CSV (multipart/form-data, поле file)
--enqueue.php — эндпоинт для создания кампании и постановки всех пользователей в очередь (POST JSON: title, body)
--worker.php — CLI-воркер для обработки ожидающих сообщений (php worker.php)
--example.csv — пример CSV файла (формат: phone,name)
+1. db.sql — SQL для создания базы данных и таблиц (MySQL/MariaDB)
+2. db.php — подключение к базе данных через PDO
+3. upload.php — эндпоинт для загрузки CSV (multipart/form-data, поле file)
+4. enqueue.php — эндпоинт для создания кампании и постановки всех пользователей в очередь (POST JSON: title, body)
+5. worker.php — CLI-воркер для обработки ожидающих сообщений (php worker.php)
+6. example.csv — пример CSV файла (формат: phone,name)
 
 Usage:
 1. Импортировать db.sql в MySQL: ```mysql -u root -p < db.sql``` (подставьте свои учетные данные)
